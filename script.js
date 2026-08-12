@@ -1,17 +1,17 @@
- const botoes = document.querySelector("button");
+ const botoes = document.querySelectorAll("button");
 
-    botoes.foreach(function (botao){
+    botoes.forEach(function (botao){
         let curtiu = false;
         botao.addEventListener("click", botaoClicado);
         function botaoClicado(){
             console.log("fuiclicado");
             let texto = botao.querySelector("span");
             if(curtiu === false){
-                texto.textContect++;
+                texto.textContecnt++;
                 curtiu = true;
             }
             else{
-                texto.textContent--;
+                texto.textContecnt--;
                 curtiu = false;
             }
             }
