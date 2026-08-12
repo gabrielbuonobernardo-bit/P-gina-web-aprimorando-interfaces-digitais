@@ -7,11 +7,11 @@
             console.log("fuiclicado");
             let texto = botao.querySelector("span");
             if(curtiu === false){
-                texto.textContecnt++;
+                texto.textContent++;
                 curtiu = true;
             }
             else{
-                texto.textContecnt--;
+                texto.textContent--;
                 curtiu = false;
             }
             }
